@@ -175,7 +175,6 @@ export const aboutPage = {
     { label: 'Studio', value: company.name },
     { label: 'Company', value: company.legalName },
     { label: 'Founded', value: company.founded },
-    { label: 'CIN', value: company.cin },
     { label: 'Hours', value: company.hours },
   ],
   values: {
@@ -201,7 +200,6 @@ export const contactPage = {
     eyebrow: 'Project brief',
     title: ['Tell us what', "you're building."],
     text: 'Share a few details and it comes straight to our team. We reply within a day with next steps.',
-    budgets: ['Under ₹50,000', '₹50,000 to ₹2 lakh', '₹2 lakh to ₹5 lakh', 'Above ₹5 lakh'],
     types: ['SaaS platform', 'Website or store', 'Mobile app', 'AI solution', 'Automation', 'College project', 'Something else'],
   },
 };

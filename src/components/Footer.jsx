@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="container">
         <div className="footer-top">
           <div className="footer-brand">
-            <a href="/" className="brand lg" aria-label="Tezco home"><Logo size={40} /><Wordmark height={24} /></a>
+            <a href="/" className="brand lg" aria-label="Tezco home"><Logo size={40} lazy /><Wordmark height={24} lazy /></a>
             <p>{footer.tagline}</p>
             <Button href="/contact/">Get Started</Button>
           </div>

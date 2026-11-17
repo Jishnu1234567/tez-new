@@ -13,7 +13,7 @@ const ENDPOINT = 'https://api.web3forms.com/submit';
 const KEY = import.meta.env.VITE_WEB3FORMS_KEY || '';
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-const EMPTY = { name: '', email: '', phone: '', type: '', budget: '', message: '', consent: false, botcheck: '' };
+const EMPTY = { name: '', email: '', phone: '', type: '', message: '', consent: false, botcheck: '' };
 
 function validate(v) {
   const e = {};
@@ -40,7 +40,7 @@ export default function ProjectForm() {
     if (errors[k]) setErrors((p) => ({ ...p, [k]: undefined }));
   };
 
-  const summary = `Name: ${v.name}\nEmail: ${v.email}\nPhone: ${v.phone || '-'}\nProject: ${v.type}\nBudget: ${v.budget || '-'}\n\n${v.message}`;
+  const summary = `Name: ${v.name}\nEmail: ${v.email}\nPhone: ${v.phone || '-'}\nProject: ${v.type}\n\n${v.message}`;
   const mailto = `mailto:${company.email}?subject=${encodeURIComponent(`Project enquiry: ${v.type || 'New project'}`)}&body=${encodeURIComponent(`Hi Tezco,\n\n${summary}`)}`;
   const wa = `${company.whatsappBase}?text=${encodeURIComponent(`Hi Tezco,\n\n${summary}`)}`;
 
@@ -72,7 +72,6 @@ export default function ProjectForm() {
         email: v.email,
         phone: v.phone || 'Not given',
         project: v.type,
-        budget: v.budget || 'Not given',
         message: v.message,
         page: typeof window !== 'undefined' ? window.location.href : '',
       }).forEach(([k, val]) => body.append(k, val));
@@ -113,17 +112,10 @@ export default function ProjectForm() {
             <input name="email" type="email" required value={v.email} onChange={set('email')} autoComplete="email" inputMode="email" maxLength={120} {...aria('email')} />
             {err('email')}
           </label>
-          <label>
+          <label className="is-full">
             <span>Phone or WhatsApp</span>
             <input name="phone" type="tel" value={v.phone} onChange={set('phone')} autoComplete="tel" inputMode="tel" maxLength={20} placeholder="Optional" {...aria('phone')} />
             {err('phone')}
-          </label>
-          <label>
-            <span>Budget</span>
-            <select name="budget" value={v.budget} onChange={set('budget')}>
-              <option value="">Not sure yet</option>
-              {f.budgets.map((b) => <option key={b} value={b}>{b}</option>)}
-            </select>
           </label>
 
           <fieldset className="pg-types" {...(errors.type ? { 'aria-describedby': 'pf-type-err' } : {})}>

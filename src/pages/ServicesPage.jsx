@@ -7,6 +7,7 @@ import ContactSection from '../components/ContactSection.jsx';
 import Faq from '../components/Faq.jsx';
 import { company } from '../data/content.js';
 import { PaperHead, ArrowUpRight, useInView, useParallax } from '../components/Paper.jsx';
+import { responsive } from '../components/responsive.js';
 
 function ServiceBlock({ s, i }) {
   const d = serviceDetails[s.slug];
@@ -15,7 +16,7 @@ function ServiceBlock({ s, i }) {
   return (
     <article id={s.slug} className={`pg-svc${i % 2 ? ' is-flip' : ''}${on ? ' pp-on' : ''}`} ref={ref}>
       <div className="pg-svc-media pp-a">
-        <div className="pp-plx" ref={plx} aria-hidden="true"><img src={d.image} alt="" loading="lazy" /></div>
+        <div className="pp-plx" ref={plx} aria-hidden="true"><img src={d.image} {...responsive(d.image, '(max-width: 900px) 100vw, 50vw')} alt="" loading="lazy" /></div>
         <span className="pp-tag">{String(i + 1).padStart(2, '0')} / {String(services.items.length).padStart(2, '0')}</span>
         {d.price && <span className="pp-pill is-accent pg-svc-price">{d.price}</span>}
       </div>
@@ -31,7 +32,7 @@ function ServiceBlock({ s, i }) {
         </div>
         <div className="pp-a" style={{ '--d': '.3s' }}>
           <a className="pp-btn is-accent" href="/contact/">Discuss this service<span className="pp-btn-ic"><ArrowUpRight /></span></a>
-          <a className="pp-btn is-dark svc-more-link" href={servicePages[s.slug].path}>Learn more<span className="pp-btn-ic"><ArrowUpRight /></span></a>
+          <a className="pp-btn is-dark svc-more-link" href={servicePages[s.slug].path}>Learn more<span className="sr-only"> about {s.title}</span><span className="pp-btn-ic"><ArrowUpRight /></span></a>
         </div>
       </div>
     </article>

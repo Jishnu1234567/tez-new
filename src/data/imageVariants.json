@@ -1,0 +1,546 @@
+{
+  "/images/photos/about-card-code.webp": {
+    "w": 700,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/about-card-dev.webp": {
+    "w": 900,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/photos/about-kinetic.webp": {
+    "w": 1300,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/photos/ai-brain.webp": {
+    "w": 700,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/analytics-laptop.webp": {
+    "w": 700,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/bright-workspace.webp": {
+    "w": 1200,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/photos/code-screen.webp": {
+    "w": 700,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/desks-top-view.webp": {
+    "w": 700,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/hero-capsule.webp": {
+    "w": 1200,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/photos/hero-mark.webp": {
+    "w": 1500,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/photos/hero-scene-sm.webp": {
+    "w": 1280,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/photos/hero-scene.webp": {
+    "w": 2560,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/photos/laptop-code.webp": {
+    "w": 700,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/meeting-laptops.webp": {
+    "w": 700,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/phone-app.webp": {
+    "w": 700,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/server-racks.webp": {
+    "w": 700,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/students.webp": {
+    "w": 700,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/team-hands.webp": {
+    "w": 700,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/team-high-five.webp": {
+    "w": 900,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/photos/team-laughing.webp": {
+    "w": 1200,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/photos/team-table.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/wireframe-sketch.webp": {
+    "w": 700,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/woman-laptop.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/photos/workshop-notes.webp": {
+    "w": 900,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/portfolio/editor-panel.webp": {
+    "w": 912,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/build-capsule.webp": {
+    "w": 1200,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/code-dark-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/code-dark.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/contact-about.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/contact-boardroom-sm.webp": {
+    "w": 720,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/contact-boardroom.webp": {
+    "w": 2000,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/contact-handshake.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/contact-process.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/contact-services.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/contact-work.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/cta-servers-sm.webp": {
+    "w": 720,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/cta-servers.webp": {
+    "w": 2000,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/earth-night-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/earth-night.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/laptop-glow-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/laptop-glow.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/page-about-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/page-about.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/page-process-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/page-process.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/page-services-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/page-services.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/page-work-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/page-work.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/svc-ai-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/svc-automation-ai-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/svc-automation-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/svc-college-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/svc-mobile-app-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/svc-mobile-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/svc-saas-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/svc-web-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/svcp-ai-apps.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/svcp-ai.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/svcp-automation-ai.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/svcp-automation.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/svcp-college-team.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/svcp-college.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/svcp-mobile.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/svcp-saas.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/svcp-web-site.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/svcp-web.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/team-meeting-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/team-meeting.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/team-review-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/team-review.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/stock/workspace-sm.webp": {
+    "w": 800,
+    "variants": [
+      480
+    ]
+  },
+  "/images/stock/workspace.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/work/element/card.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/work/element/gallery.webp": {
+    "w": 2000,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/work/element/home.webp": {
+    "w": 1550,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/work/element/mobile.webp": {
+    "w": 780,
+    "variants": [
+      480
+    ]
+  },
+  "/images/work/element/passion.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/work/element/recording.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/work/element/records.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/work/ranjith/home.webp": {
+    "w": 1600,
+    "variants": [
+      480,
+      800
+    ]
+  },
+  "/images/work/ranjith/mobile.webp": {
+    "w": 780,
+    "variants": [
+      480
+    ]
+  },
+  "/video/process-cliff-poster.webp": {
+    "w": 720,
+    "variants": [
+      480
+    ]
+  }
+}

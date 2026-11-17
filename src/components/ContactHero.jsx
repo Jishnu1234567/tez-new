@@ -3,6 +3,7 @@ import { company } from '../data/content.js';
 import { contactHero } from '../data/pages.js';
 import { Logo } from './Icons.jsx';
 import './ContactHero.css';
+import { responsive } from './responsive.js';
 
 // Contact page hero: a framed card of slowly swirling orange smoke on black with a
 // centred headline and a "tell us your idea" pill that opens WhatsApp, then a
@@ -24,7 +25,7 @@ export default function ContactHero() {
         <div className="ch-card">
           <picture>
             <source media="(max-width: 760px)" srcSet={h.imageSm} />
-            <img className="ch-plate" src={h.image} width="2000" height="1333" alt="" aria-hidden="true" fetchpriority="high" />
+            <img className="ch-plate" src={h.image} {...responsive(h.image, '(max-width: 900px) 100vw, 60vw')} width="2000" height="1333" alt="" aria-hidden="true" fetchpriority="high" />
           </picture>
           <span className="ch-shade" aria-hidden="true" />
           <div className="ch-in">

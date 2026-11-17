@@ -5,6 +5,7 @@ import { ProcessCards } from '../components/Services.jsx';
 import ContactSection from '../components/ContactSection.jsx';
 import Faq from '../components/Faq.jsx';
 import { PaperHead, Eyebrow, ArrowUpRight, useInView, useParallax } from '../components/Paper.jsx';
+import { responsive } from '../components/responsive.js';
 
 // One page per service (/services/saas-development/, ...). Same cream panels as the
 // Services page: a hero with the service photo, who it is for, what is included, the
@@ -41,7 +42,7 @@ export default function ServiceDetailPage({ slug }) {
           </div>
         </div>
         <div className="sd-hero-media pp-a" style={{ '--d': '.1s' }}>
-          <div className="pp-plx" ref={plx} aria-hidden="true"><img src={d.image} alt="" fetchpriority="high" /></div>
+          <div className="pp-plx" ref={plx} aria-hidden="true"><img src={d.image} {...responsive(d.image, '(max-width: 900px) 100vw, 50vw')} alt="" fetchpriority="high" /></div>
           {d.price && <span className="pp-pill is-accent pg-svc-price">{d.price}</span>}
         </div>
       </section>
@@ -97,7 +98,7 @@ export default function ServiceDetailPage({ slug }) {
           {others.map((o, i) => (
             <li className="pp-a" style={{ '--d': `${i * 0.06}s` }} key={o.slug}>
               <a href={servicePages[o.slug].path}>
-                <span className="sd-more-img"><img src={o.image} alt="" loading="lazy" /></span>
+                <span className="sd-more-img"><img src={o.image} {...responsive(o.image, '(max-width: 900px) 50vw, 20vw')} alt="" loading="lazy" /></span>
                 <strong>{o.title}</strong>
                 <span>{o.text}</span>
                 <span className="pp-circle" aria-hidden="true"><ArrowUpRight /></span>

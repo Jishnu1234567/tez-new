@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { useVideoSrc } from './useClient.js';
 import './Opening.css';
+import { responsive } from './responsive.js';
 
 // A tall section with a sticky, full-screen inner frame. While it is pinned the media
 // card opens from an inset rounded frame to full screen (--p 0 -> 1), then the page
@@ -46,7 +47,7 @@ export default function PinnedHero({ light, video, videoMobile, image, poster, t
           {video ? (
             <video ref={media} className="vh-video" src={videoSrc} poster={poster} autoPlay loop muted playsInline preload="auto" aria-hidden="true" />
           ) : (
-            <img ref={media} className="vh-video vh-photo" src={image} alt="" fetchpriority="high" />
+            <img ref={media} className="vh-video vh-photo" src={image} {...responsive(image, '100vw')} alt="" fetchpriority="high" />
           )}
           {(image || variant === 'page') && <span className="vh-veil" aria-hidden="true" />}
           <div className="vh-content">

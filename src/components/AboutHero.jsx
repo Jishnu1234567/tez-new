@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { useIsoLayoutEffect } from './useClient.js';
 import { aboutHero } from '../data/pages.js';
 import './AboutHero.css';
+import { responsive } from './responsive.js';
 
 // About page hero: white stage, a giant condensed title that spans the width, and an
 // exploded 3D view of a product being built (code, design, live site) that follows the
@@ -142,7 +143,7 @@ export default function AboutHero() {
                 <span className="ah-wf ah-wf--card" /><span className="ah-wf ah-wf--card2" /><span className="ah-wf ah-wf--card3" />
               </div>
               <div className="ah-layer ah-layer--launch" style={{ '--z': 2 }}>
-                <img src={h.shot} width="1550" height="872" alt="" />
+                <img src={h.shot} {...responsive(h.shot, '(max-width: 760px) 75vw, 560px')} width="1550" height="872" alt="" />
               </div>
               <span className="ah-guide ah-guide--a" /><span className="ah-guide ah-guide--b" />
               <span className="ah-guide ah-guide--c" /><span className="ah-guide ah-guide--d" />

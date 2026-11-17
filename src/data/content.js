@@ -45,7 +45,8 @@ export const hero = {
     src: '/images/stock/build-capsule.webp',
     alt: 'A laptop showing code on a bright desk beside a plant and a yellow cup',
   },
-  explore: { label: 'Explore our work', ring: 'EXPLORE OUR WORK • TEZCO SOLUTIONS • ', href: '/work/' },
+  // The label repeats the ring text so the accessible name matches what is visible.
+  explore: { label: 'Explore our work, Tezco Solutions', ring: 'EXPLORE OUR WORK • TEZCO SOLUTIONS • ', href: '/work/' },
   // Orange message composer: types real project ideas, sends the shown one on WhatsApp.
   composer: {
     name: 'Tezco team',

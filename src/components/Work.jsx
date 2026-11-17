@@ -1,5 +1,6 @@
 import { work } from '../data/content.js';
 import { PaperHead, ArrowUpRight, useInView } from './Paper.jsx';
+import { responsive } from './responsive.js';
 
 // Selected work: image cards with a tag pill, arrow button, title, summary and a
 // result pill. A dark card beside them notes the builds still in development.
@@ -12,7 +13,7 @@ export default function Work() {
       <div className={`pp-cases${on ? ' pp-on' : ''}`} ref={ref}>
         {work.projects.map((p, i) => (
           <a className="pp-case pp-a" style={{ '--d': `${i * 0.1}s` }} href="/work/" key={p.name}>
-            <img src={p.image} alt={p.alt} loading="lazy" />
+            <img src={p.image} {...responsive(p.image, '(max-width: 900px) 100vw, 50vw')} alt={p.alt} loading="lazy" />
             <span className="pp-case-shade" aria-hidden="true" />
             <span className="pp-tag">{p.tag}</span>
             <span className="pp-circle is-white" aria-hidden="true"><ArrowUpRight /></span>

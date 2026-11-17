@@ -3,6 +3,7 @@ import { services } from '../data/content.js';
 import { PaperHead, Eyebrow, FillTitle, ArrowUpRight, useInView } from './Paper.jsx';
 import { Layers, Code, Mobile, Spark, Bolt, Cap } from './Icons.jsx';
 import { servicePages } from '../data/servicePages.js';
+import { responsive } from './responsive.js';
 
 const SVC_ICONS = { saas: Layers, web: Code, mobile: Mobile, ai: Spark, automation: Bolt, college: Cap };
 
@@ -113,7 +114,7 @@ export function ServiceStack() {
                   <span className="ss-ghost" aria-hidden="true">{pad(i + 1)}</span>
                 </span>
                 <span className="ss-media">
-                  <img src={s.image} alt="" loading="lazy" />
+                  <img src={s.image} {...responsive(s.image, '(max-width: 1000px) 100vw, 45vw')} alt="" loading="lazy" />
                   <span className="ss-media-glow" aria-hidden="true" />
                 </span>
                 <span className="ss-shade" aria-hidden="true" />

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useIsoLayoutEffect, useVideoSrc } from './useClient.js';
 import { portfolioHero } from '../data/pages.js';
 import './PortfolioHero.css';
+import { responsive } from './responsive.js';
 
 // Portfolio hero: a tall rounded panel with a looping clifftop video and floating cards
 // that show real project screenshots (left), and a calm off-white column with the
@@ -58,7 +59,7 @@ export default function PortfolioHero() {
   return (
     <section className="pf" ref={root} aria-labelledby="pf-title">
       <div className="pf-panel">
-        <img className="pf-photo" src={h.poster} alt="" aria-hidden="true" fetchpriority="high" />
+        <img className="pf-photo" src={h.poster} {...responsive(h.poster, '100vw')} alt="" aria-hidden="true" fetchpriority="high" />
         {!still && <video ref={video} className={`pf-video${live ? ' is-live' : ''}`} src={src} autoPlay loop muted playsInline preload="auto" aria-hidden="true" />}
         <svg className="pf-dust" viewBox="0 0 400 160" aria-hidden="true">
           <circle cx="40" cy="30" r="1.6" /><circle cx="120" cy="70" r="1.1" /><circle cx="210" cy="24" r="1.4" />

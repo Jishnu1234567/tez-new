@@ -2,6 +2,7 @@ import { useRef } from 'react';
 import { cta } from '../data/content.js';
 import { Eyebrow, FillTitle, ArrowUpRight, useInView, useParallax } from './Paper.jsx';
 import { Phone, Mail } from './Icons.jsx';
+import { responsive } from './responsive.js';
 
 // Contact: a large rounded image panel with the headline, three pill buttons
 // (WhatsApp, phone, email) and a footer line with hours and availability.
@@ -28,7 +29,7 @@ export default function ContactSection({ image = cta.image, imageSm = image === 
         <div className="pp-plx" ref={plx} aria-hidden="true">
           <picture>
             {imageSm && <source media="(max-width: 700px)" srcSet={imageSm} />}
-            <img className="pp-contact-img" src={image} alt="" loading="lazy" />
+            <img className="pp-contact-img" src={image} {...responsive(image, '100vw')} alt="" loading="lazy" />
           </picture>
         </div>
         <span className="pp-contact-shade" aria-hidden="true" />

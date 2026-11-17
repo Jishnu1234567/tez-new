@@ -3,6 +3,7 @@ import { hero, company } from '../data/content.js';
 import { brand, Layers, Code, Mobile, Spark, Bolt, Cap } from './Icons.jsx';
 import { heroLayout, aboutFirst } from '../heroVariant.js';
 import './Hero.css';
+import { responsive } from './responsive.js';
 
 const Arrow = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -83,7 +84,7 @@ function Composer({ data }) {
   return (
     <div className="hx-chat" data-reveal>
       <div className="hx-chat-head">
-        <span className="hx-chat-av"><img src={brand.logomark.orange} alt="" /></span>
+        <span className="hx-chat-av"><img src={brand.logomark.orange} alt="" width="21" height="19" /></span>
         <div>
           <strong>{data.name}</strong>
           <small><i aria-hidden="true" />{data.status}</small>
@@ -238,7 +239,7 @@ export default function Hero() {
             <div className="hz-aside">
               {intro}
               <figure className="hx-shot">
-                <img src={hero.shot.src} alt={hero.shot.alt} width="700" height="525" fetchpriority="high" />
+                <img src={hero.shot.src} {...responsive(hero.shot.src, '(max-width: 760px) 100vw, 460px')} alt={hero.shot.alt} width="700" height="525" fetchpriority="high" />
               </figure>
               <ExploreBadge data={hero.explore} />
             </div>

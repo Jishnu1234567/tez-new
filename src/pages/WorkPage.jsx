@@ -5,6 +5,7 @@ import { useInView } from '../components/Paper.jsx';
 import { Logo, Wordmark, Mail, Phone, WhatsApp, brand } from '../components/Icons.jsx';
 import PortfolioHero from '../components/PortfolioHero.jsx';
 import './Work.css';
+import { responsive } from '../components/responsive.js';
 
 // Work page: a portfolio in warm near-black with amber accents.
 // Split hero with project cards over a video panel, a project index, a full case study,
@@ -91,7 +92,7 @@ function CaseStudy({ cs }) {
         <figure className={`wk-shot${shotOn ? ' wk-in' : ''}`} ref={shotRef}>
           <a className="wk-shot-frame wk-e" href={c.url} target="_blank" rel="noreferrer" aria-label={`Visit the ${cs.project} website (opens in a new tab)`}>
             <span className="wk-shot-bar" aria-hidden="true"><i /><i /><i /><span>{cs.domain}</span></span>
-            <img src={cs.image.src} width={cs.image.width} height={cs.image.height} alt={cs.image.alt} loading="lazy" decoding="async" />
+            <img src={cs.image.src} {...responsive(cs.image.src, '(max-width: 1300px) 100vw, 1300px')} width={cs.image.width} height={cs.image.height} alt={cs.image.alt} loading="lazy" decoding="async" />
             <span className="wk-shot-cta" aria-hidden="true">Visit live site ↗</span>
           </a>
         </figure>
@@ -152,12 +153,12 @@ function Finale() {
           <p className="wk-lead wk-e" style={{ '--d': '.32s' }}>{f.text}</p>
           <a className="wk-btn is-lg wk-e" style={{ '--d': '.42s' }} href={f.cta.href}>{f.cta.label}<span className="wk-btn-ic"><ArrowUR /></span></a>
         </div>
-        <img className="wk-editor wk-e wk-e--editor" style={{ '--d': '.5s' }} src={f.editor} alt="" aria-hidden="true" loading="lazy" />
+        <img className="wk-editor wk-e wk-e--editor" style={{ '--d': '.5s' }} src={f.editor} {...responsive(f.editor, '(max-width: 760px) 118vw, 66vw')} width="912" height="700" alt="" aria-hidden="true" loading="lazy" decoding="async" />
       </div>
 
       <div className="wk-wrap wk-foot">
         <div className="wk-foot-brand wk-e" style={{ '--d': '.6s' }}>
-          <a href="/" className="wk-foot-logo" aria-label="Tezco home"><Logo size={34} /><Wordmark height={18} /></a>
+          <a href="/" className="wk-foot-logo" aria-label="Tezco home"><Logo size={34} lazy /><Wordmark height={18} lazy /></a>
           <p>{f.blurb[0]}{' '}<br />{f.blurb[1]}</p>
           <div className="wk-social">
             <a href={company.whatsapp} target="_blank" rel="noreferrer" aria-label="WhatsApp"><WhatsApp width={18} height={18} /></a>

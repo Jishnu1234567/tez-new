@@ -5,6 +5,7 @@ import ProcessHero from '../components/ProcessHero.jsx';
 import ContactSection from '../components/ContactSection.jsx';
 import Faq from '../components/Faq.jsx';
 import { PaperHead, useInView, useParallax } from '../components/Paper.jsx';
+import { responsive } from '../components/responsive.js';
 
 function Step({ s, d, i }) {
   const [ref, on] = useInView(0.15);
@@ -20,7 +21,7 @@ function Step({ s, d, i }) {
         <ul className="pg-checks pp-a" style={{ '--d': '.2s' }}>{d.get.map((g) => <li key={g}>{g}</li>)}</ul>
       </div>
       <div className="pg-step-media pp-a" style={{ '--d': `${0.1 + i * 0.02}s` }}>
-        <div className="pp-plx" ref={plx} aria-hidden="true"><img src={d.image} alt="" loading="lazy" /></div>
+        <div className="pp-plx" ref={plx} aria-hidden="true"><img src={d.image} {...responsive(d.image, '(max-width: 900px) 100vw, 50vw')} alt="" loading="lazy" /></div>
       </div>
     </li>
   );

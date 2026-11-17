@@ -28,20 +28,21 @@ export const Search = (p) => (<svg {...base} {...p}><circle cx="11" cy="11" r="6
 
 // Official Tezco brand assets (copied from "Brand Identity/Logos" into public/brand).
 export const brand = {
-  logomark: { orange: '/brand/logomark-orange.webp', white: '/brand/logomark-white.webp', black: '/brand/logomark-black.webp' },
-  wordmark: { orange: '/brand/wordmark-orange-sm.webp', white: '/brand/wordmark-white-sm.webp', black: '/brand/wordmark-black-sm.webp' },
+  logomark: { orange: '/brand/logomark-orange-xs.webp', white: '/brand/logomark-white-xs.webp', black: '/brand/logomark-black-xs.webp' },
+  wordmark: { orange: '/brand/wordmark-orange-xs.webp', white: '/brand/wordmark-white-xs.webp', black: '/brand/wordmark-black-xs.webp' },
   // Full-resolution wordmark for the giant footer lettering.
   wordmarkLarge: { orange: '/brand/wordmark-orange.png' },
 };
 
 // The "TE" logomark. Its artwork ratio is 1527 x 1395.
-export const Logo = ({ size = 28, color = 'orange' }) => (
+// `lazy` for copies below the fold (the footer), so they never compete with the first paint.
+export const Logo = ({ size = 28, color = 'orange', lazy = false }) => (
   <img src={brand.logomark[color]} alt="" aria-hidden="true" className="logomark"
-    width={size} height={Math.round(size * 1395 / 1527)} />
+    width={size} height={Math.round(size * 1395 / 1527)} {...(lazy ? { loading: 'lazy', decoding: 'async' } : {})} />
 );
 
 // The "TEZCO" wordmark. Its artwork ratio is 2699 x 459.
-export const Wordmark = ({ height = 18, color = 'white', className = '' }) => (
+export const Wordmark = ({ height = 18, color = 'white', className = '', lazy = false }) => (
   <img src={brand.wordmark[color]} alt="Tezco" className={`wordmark ${className}`}
-    height={height} width={Math.round(height * 2699 / 459)} />
+    height={height} width={Math.round(height * 2699 / 459)} {...(lazy ? { loading: 'lazy', decoding: 'async' } : {})} />
 );

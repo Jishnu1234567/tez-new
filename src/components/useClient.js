@@ -26,10 +26,26 @@ export function useMounted() {
   return mounted;
 }
 
-/* Picks the phone or desktop video only after mount, so phones never start the large file. */
+/* True a moment after the window "load" event, once the first paint is done.
+   Heavy, non-critical downloads (hero videos) wait for this so they never compete
+   with the fonts, poster and script the first paint needs. */
+export function useAfterLoad(delay = 900) {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    let timer;
+    const go = () => { timer = setTimeout(() => setReady(true), delay); };
+    if (document.readyState === 'complete') go();
+    else window.addEventListener('load', go, { once: true });
+    return () => { clearTimeout(timer); window.removeEventListener('load', go); };
+  }, [delay]);
+  return ready;
+}
+
+/* Picks the phone or desktop video only after the page has loaded (the poster shows
+   until then), so phones never start the large file and the video never delays LCP. */
 export function useVideoSrc(desktop, mobile, query = '(max-width: 900px)') {
-  const mounted = useMounted();
+  const ready = useAfterLoad();
   const small = useMediaQuery(query);
-  if (!mounted) return undefined;
+  if (!ready) return undefined;
   return small && mobile ? mobile : desktop;
 }

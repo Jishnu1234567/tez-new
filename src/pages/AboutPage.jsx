@@ -4,6 +4,7 @@ import WhyTezco from '../components/WhyTezco.jsx';
 import Testimonials from '../components/Testimonials.jsx';
 import ContactSection from '../components/ContactSection.jsx';
 import { PaperHead, Eyebrow, FillTitle, useInView, useParallax } from '../components/Paper.jsx';
+import { responsive } from '../components/responsive.js';
 
 function Story() {
   const s = aboutPage.story;
@@ -20,7 +21,7 @@ function Story() {
         </dl>
       </div>
       <div className="pg-story-media pp-a" style={{ '--d': '.1s' }}>
-        <div className="pp-plx" ref={plx} aria-hidden="true"><img src={s.image} alt="" loading="lazy" /></div>
+        <div className="pp-plx" ref={plx} aria-hidden="true"><img src={s.image} {...responsive(s.image, '(max-width: 900px) 100vw, 50vw')} alt="" loading="lazy" /></div>
       </div>
     </section>
   );
