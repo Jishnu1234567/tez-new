@@ -172,7 +172,7 @@ export default function Hero() {
   const zig = heroLayout === 'zig';
   const titleRef = useRef(null);   // classic: the single headline line
   const line1Ref = useRef(null);   // zigzag: "BUILD"
-  const line2Ref = useRef(null);   // zigzag: "WHAT'S NEXT"
+  const line2Ref = useRef(null);   // zigzag: "WHAT COUNTS"
   const keyRef = useRef(null);
 
   useEffect(() => {
@@ -181,18 +181,10 @@ export default function Hero() {
       const inner = box.clientWidth - parseFloat(getComputedStyle(box).paddingLeft) - parseFloat(getComputedStyle(box).paddingRight);
       if (!zig) { fitText(titleRef.current, inner * 0.99); return; }
       const phone = window.innerWidth <= 760;
-      // Desktop: "WHAT'S NEXT" fills the row beside the keycap. Phone: it fills the full width.
       const keyZone = phone ? 0 : (keyRef.current?.offsetWidth || 250) + 40;
-      let size = fitText(line2Ref.current, (inner - keyZone) * 0.99);
-      if (!phone) {
-        // Keep both headline rows, the cards and the navbar inside one screen.
-        const cardsH = box.querySelector('.hx-cards')?.offsetHeight || 260;
-        const maxByHeight = (window.innerHeight - 92 - cardsH - 190) / (2 * 0.84);
-        if (size > maxByHeight) {
-          size = Math.max(64, maxByHeight);
-          line2Ref.current.style.fontSize = `${size}px`;
-        }
-      }
+      // Keep WHAT COUNTS proportioned beside the keycap and leave open space on the bottom-left.
+      const target = phone ? inner * 0.99 : Math.min((inner - keyZone) * 0.96, inner * 0.62);
+      const size = fitText(line2Ref.current, target);
       line1Ref.current.style.fontSize = `${size}px`;
       const l1 = line1Ref.current.getBoundingClientRect();
       box.style.setProperty('--l1w', `${l1.width}px`);
@@ -231,7 +223,7 @@ export default function Hero() {
         <div className="hx hx--zig">
           <div className="hx-rule top" />
           <div className="hz-grid">
-            {/* One h1; its two lines are placed in opposite corners of the grid. */}
+            {/* One heading; its two lines are placed in opposite corners of the grid. */}
             <h2 className="hz-h1">
               <span className="hz-l1"><span ref={line1Ref}>{hero.titleLines[0]}</span></span>
               <span className="hz-l2"><span ref={line2Ref}>{hero.titleLines[1]}</span></span>
