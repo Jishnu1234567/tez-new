@@ -215,6 +215,15 @@ export const work = {
       image: '/images/work/ranjith/home.webp',
       alt: 'Ranjith Meleppat portfolio website, designed and built by Tezco',
     },
+    {
+      name: 'ibus.world',
+      tag: 'Web design · Development · Travel & tourism',
+      summary: 'A travel and bus-ticketing website with Kerala and Kashmir holiday packages, 90 group tours by coach, enquiry forms and one-tap WhatsApp booking.',
+      result: 'Live · Responsive · Launched 2026',
+      url: 'https://ibus.world/',
+      image: '/images/work/ibus/home.webp',
+      alt: 'ibus.world travel website, designed and built by Tezco, showing bus tickets, holidays and group tours from Kerala',
+    },
   ],
   pending: { tag: 'In development', title: 'More launches on the way', text: 'Further client projects are in progress and will appear here as they go live.' },
 };

@@ -158,6 +158,21 @@ export const caseStudies = {
       'A contact section and FAQ written for search engines and AI assistants, on a fully responsive build',
     ],
   },
+  'ibus.world': {
+    client: 'ibus.world',
+    industry: 'Travel, bus tickets and holidays',
+    services: ['Web design', 'Development', 'Responsive build', 'Launch'],
+    year: '2026',
+    url: 'https://ibus.world/',
+    overview: 'ibus.world is a Kerala travel company with offices in Aluva and Vyttila, Kochi, offering bus tickets, Kerala and Kashmir holiday packages, group tours by coach, international trips, vehicle hire, flights, trains and speed parcels. They needed a website that makes it easy to explore trips, request a price and reach a real person straight away.',
+    built: [
+      'A full-bleed Kerala backwaters hero with clear routes into bus tickets, holidays, group tours and international trips',
+      'A holiday finder that filters by trip length and travel style, plus dedicated Kerala, Kashmir, South India, Velankanni and international sections',
+      'A bus-ticket booking flow that links to the ibus.co.in ticket site, alongside flight, train and speed-parcel enquiry routes',
+      'A catalogue of 90 coach group tours organised by trip length, from day trips to four-day journeys',
+      'A structured enquiry form that sends details by WhatsApp or email, travel guides, a detailed FAQ and content built for search engines and AI assistants, on a fully responsive site',
+    ],
+  },
 };
 
 // About page.
@@ -230,7 +245,8 @@ export const portfolio = {
     rows: [
       { n: '01', name: 'Element Sound Studio', what: 'Web design · Development', field: 'Music studio', year: '2026', status: 'Live', href: '#element' },
       { n: '02', name: 'Ranjith Meleppat', what: 'Portfolio website', field: 'Music composer', year: '2026', status: 'Live', href: '#ranjith' },
-      { n: '03', name: 'Next launch', what: 'Client build in progress', field: 'Under wraps', year: '2026', status: 'Building' },
+      { n: '03', name: 'ibus.world', what: 'Web design · Development', field: 'Travel & tourism', year: '2026', status: 'Live', href: '#ibus' },
+      { n: '04', name: 'Next launch', what: 'Client build in progress', field: 'Under wraps', year: '2026', status: 'Building' },
     ],
   },
   // Each case study: heading, details, one framed screenshot, the brief and what we built.
@@ -252,6 +268,15 @@ export const portfolio = {
       platform: 'Responsive web',
       domain: 'ranjithmeleppat.elementkochi.com',
       image: { src: '/images/work/ranjith/home.webp', width: 1600, height: 900, alt: 'Ranjith Meleppat portfolio website: "Hi, I\u2019m Ranjith Meleppat, music composer and producer"' },
+    },
+    {
+      slug: 'ibus',
+      project: 'ibus.world',
+      kicker: 'Case study 03',
+      tagline: 'A travel and bus-ticketing website built to turn browsers into bookings, from Kerala houseboats to one-tap WhatsApp enquiries.',
+      platform: 'Responsive web',
+      domain: 'ibus.world',
+      image: { src: '/images/work/ibus/home.webp', width: 1600, height: 900, alt: 'ibus.world website: "Bus tickets, holidays and group tours from Kerala" with a houseboat on the backwaters' },
     },
   ],
   marquee: ['SaaS platforms', 'Websites', 'Mobile apps', 'AI solutions', 'Automation', 'College projects'],
@@ -330,12 +355,12 @@ export const portfolioHero = {
   video: '/video/process-cliff.mp4',
   videoMobile: '/video/process-cliff-540.mp4',
   poster: '/video/process-cliff-poster.webp',
-  project: { label: 'Live projects', name: 'Studio and artist websites', chip: 'Launched 2026', link: 'View case studies', href: '#element' },
+  project: { label: 'Live projects', name: 'Websites, travel & booking', chip: 'Launched 2026', link: 'View case studies', href: '#element' },
   builds: [
     { name: 'Websites and stores', chip: 'Web', href: '/services/#web' },
     { name: 'SaaS platforms', chip: 'SaaS', href: '/services/#saas' },
     { name: 'Mobile apps', chip: 'iOS · Android', href: '/services/#mobile' },
   ],
   live: { text: 'Have a project in mind?', link: 'Start a project', href: '/contact/' },
-  site: { left: 'Latest launch', right: 'Live', title: 'Ranjith Meleppat', link: 'Visit the live site', href: 'https://ranjithmeleppat.elementkochi.com/' },
+  site: { left: 'Latest launch', right: 'Live', title: 'ibus.world', link: 'Visit the live site', href: 'https://ibus.world/' },
 };
