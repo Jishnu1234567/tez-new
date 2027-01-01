@@ -35,7 +35,7 @@ export const pages = {
   work: {
     path: '/work/',
     title: 'Portfolio | Websites and Apps Built by Tezco',
-    description: 'Real products designed, built and launched by Tezco, including the Element Sound Studio website. See the brief, what we built and the live result.',
+    description: 'Real products designed, built and launched by Tezco, including Element Sound Studio, Ranjith Meleppat and ibus.world. See the brief, what we built and the live result.',
     fonts: fonts('instrumentSans', 'googleSansFlex'),
     preload: '/video/process-cliff-poster.webp',
     name: 'Portfolio',

@@ -23,7 +23,7 @@ The build already includes:
 - [ ] Contact form: get a free Web3Forms access key for the enquiry inbox, set `VITE_WEB3FORMS_KEY` on the host (or in `.env`), rebuild, then send one test brief from `/contact/` and confirm it arrives.
 - [ ] Have a lawyer review `/privacy/` and `/terms/` (text lives in `src/data/legal.js`).
 - [ ] Confirm the rights to the brief-supplied media still in use: the editor panel image (Portfolio footer), the lighthouse video (Portfolio hero) and the circuit-head video (Process hero).
-- [ ] Confirm Element Sound Studio and Ranjith Meleppat are happy to be shown in the portfolio.
+- [ ] Confirm Element Sound Studio, Ranjith Meleppat and ibus.world are happy to be shown in the portfolio.
 - [ ] Point the domain at the host and turn on HTTPS.
 - [ ] Check that `/does-not-exist` shows the 404 page.
 
